@@ -3,6 +3,7 @@ function init() {
   import("./index.header-clock.js");
   import("./index.product-carousel.js");
   import("./index.product-list.js");
+  import("./index.animated-carousel.js");
 }
 
 const totalPartials = document.querySelectorAll(
